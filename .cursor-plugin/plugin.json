@@ -1,0 +1,25 @@
+{
+  "name": "wasabil",
+  "version": "1.0.0",
+  "description": "Chilean electronic invoicing (DTE/SII) — issue invoices, boletas, credit notes, reconcile bank payments and manage clients via natural language. The only invoicing platform in Chile with native MCP support.",
+  "author": {
+    "name": "Benjamín Pérez / Wasabil"
+  },
+  "homepage": "https://wasabil.com/developers/",
+  "repository": "https://github.com/bperezpereira/mcp",
+  "license": "MIT",
+  "keywords": [
+    "chile",
+    "invoicing",
+    "factura",
+    "boleta",
+    "DTE",
+    "SII",
+    "tributario",
+    "accounting",
+    "finance",
+    "ecommerce",
+    "reconciliation"
+  ],
+  "logo": "assets/logo.png"
+}
